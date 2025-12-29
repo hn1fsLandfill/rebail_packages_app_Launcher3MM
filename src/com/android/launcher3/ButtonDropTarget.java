@@ -37,6 +37,7 @@ import android.view.ViewGroup;
 import android.view.animation.DecelerateInterpolator;
 import android.view.animation.LinearInterpolator;
 import android.widget.TextView;
+import com.android.launcher3mm.R;
 
 import com.android.launcher3.util.Thunk;
 

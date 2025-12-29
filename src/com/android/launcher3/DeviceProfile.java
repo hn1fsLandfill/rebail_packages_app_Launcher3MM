@@ -16,6 +16,7 @@
 
 package com.android.launcher3;
 
+import com.android.launcher3mm.R;
 import android.appwidget.AppWidgetHostView;
 import android.content.ComponentName;
 import android.content.Context;

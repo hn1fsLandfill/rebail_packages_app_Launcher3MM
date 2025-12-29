@@ -15,6 +15,7 @@
  */
 
 package com.android.launcher3;
+import com.android.launcher3mm.R;
 
 import android.content.ComponentName;
 import android.content.ContentValues;

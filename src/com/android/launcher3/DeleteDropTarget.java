@@ -26,6 +26,7 @@ import android.view.animation.AnimationUtils;
 
 import com.android.launcher3.util.FlingAnimation;
 import com.android.launcher3.util.Thunk;
+import com.android.launcher3mm.R;
 
 public class DeleteDropTarget extends ButtonDropTarget {
 

@@ -16,6 +16,7 @@
 
 package com.android.launcher3;
 
+import com.android.launcher3mm.R;
 import android.animation.Animator;
 import android.animation.AnimatorListenerAdapter;
 import android.animation.AnimatorSet;

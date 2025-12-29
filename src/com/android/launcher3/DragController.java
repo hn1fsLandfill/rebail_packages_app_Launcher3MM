@@ -34,6 +34,7 @@ import android.view.View;
 import android.view.ViewConfiguration;
 import android.view.inputmethod.InputMethodManager;
 
+import com.android.launcher3mm.R;
 import com.android.launcher3.util.Thunk;
 
 import java.util.ArrayList;

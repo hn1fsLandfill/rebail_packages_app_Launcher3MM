@@ -16,6 +16,7 @@
 
 package com.android.launcher3;
 
+import com.android.launcher3mm.R;
 import android.annotation.TargetApi;
 import android.content.Context;
 import android.content.Intent;

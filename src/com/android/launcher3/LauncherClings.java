@@ -17,6 +17,7 @@
 package com.android.launcher3;
 
 import android.animation.ObjectAnimator;
+import com.android.launcher3mm.R;
 import android.animation.PropertyValuesHolder;
 import android.annotation.TargetApi;
 import android.app.ActivityManager;

@@ -20,6 +20,8 @@ import android.content.ComponentName;
 import android.content.Context;
 import android.util.AttributeSet;
 
+import com.android.launcher3mm.R;
+
 import com.android.launcher3.compat.UserHandleCompat;
 
 public class InfoDropTarget extends ButtonDropTarget {

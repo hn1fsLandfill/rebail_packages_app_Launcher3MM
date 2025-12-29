@@ -48,6 +48,7 @@ import android.os.UserManager;
 import android.text.TextUtils;
 import android.util.Log;
 import android.util.SparseArray;
+import com.android.launcher3mm.R;
 
 import com.android.launcher3.AutoInstallsLayout.LayoutParserCallback;
 import com.android.launcher3.LauncherSettings.Favorites;
@@ -317,7 +318,6 @@ public class LauncherProvider extends ContentProvider {
 
     private void notifyListeners() {
         // always notify the backup agent
-        LauncherBackupAgentHelper.dataChanged(getContext());
         if (mListener != null) {
             mListener.onLauncherProviderChange();
         }

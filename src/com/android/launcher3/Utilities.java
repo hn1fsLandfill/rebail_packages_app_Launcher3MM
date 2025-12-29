@@ -55,6 +55,7 @@ import android.util.SparseArray;
 import android.util.TypedValue;
 import android.view.View;
 import android.widget.Toast;
+import com.android.launcher3mm.R;
 
 import java.io.ByteArrayOutputStream;
 import java.io.IOException;

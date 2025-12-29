@@ -23,6 +23,7 @@ import android.graphics.Color;
 import android.graphics.Paint;
 import android.graphics.Rect;
 import android.graphics.drawable.Drawable;
+import com.android.launcher3mm.R;
 
 /**
  * The fast scroller popup that shows the section name the list will jump to.
@@ -139,7 +140,7 @@ public class BaseRecyclerViewFastScrollPopup {
     public void draw(Canvas c) {
         if (isVisible()) {
             // Draw the fast scroller popup
-            int restoreCount = c.save(Canvas.MATRIX_SAVE_FLAG);
+            int restoreCount = c.save();
             c.translate(mBgBounds.left, mBgBounds.top);
             mTmpRect.set(mBgBounds);
             mTmpRect.offsetTo(0, 0);

@@ -25,6 +25,7 @@ import android.view.View;
 import android.view.accessibility.AccessibilityManager;
 import android.view.animation.AccelerateInterpolator;
 import android.widget.FrameLayout;
+import com.android.launcher3mm.R;
 
 import com.android.launcher3.util.Thunk;
 

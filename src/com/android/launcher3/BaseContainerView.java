@@ -21,6 +21,7 @@ import android.graphics.Rect;
 import android.util.AttributeSet;
 import android.util.Log;
 import android.widget.LinearLayout;
+import com.android.launcher3mm.R;
 
 /**
  * A base container view, which supports resizing.

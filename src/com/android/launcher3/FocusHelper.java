@@ -16,6 +16,7 @@
 
 package com.android.launcher3;
 
+import com.android.launcher3mm.R;
 import android.util.Log;
 import android.view.KeyEvent;
 import android.view.SoundEffectConstants;

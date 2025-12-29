@@ -23,6 +23,7 @@ import android.graphics.Canvas;
 import android.util.AttributeSet;
 import android.util.Pair;
 import android.view.View;
+import com.android.launcher3mm.R;
 
 import com.android.launcher3.util.Thunk;
 

@@ -23,6 +23,7 @@ import android.graphics.Color;
 import android.graphics.Paint;
 import android.view.View;
 import android.view.ViewGroup;
+import com.android.launcher3mm.R;
 
 public class ClickShadowView extends View {
 

@@ -25,6 +25,7 @@ import android.view.View;
 import android.view.ViewConfiguration;
 import android.view.ViewGroup;
 import android.widget.RemoteViews;
+import com.android.launcher3mm.R;
 
 import com.android.launcher3.DragLayer.TouchCompleteListener;
 

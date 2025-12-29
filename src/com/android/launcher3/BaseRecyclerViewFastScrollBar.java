@@ -28,6 +28,7 @@ import android.graphics.Point;
 import android.graphics.Rect;
 import android.view.MotionEvent;
 import android.view.ViewConfiguration;
+import com.android.launcher3mm.R;
 
 import com.android.launcher3.util.Thunk;
 
